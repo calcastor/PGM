@@ -59,8 +59,8 @@ public abstract class DynamicTabEntry extends SimpleTabEntry {
   }
 
   /**
-   * Re-adds this entry to all {@link TabView}s that contain it, which has the effect of updating
-   * its skin.
+   * Re-adds this entry to all {@link TabView}s showing an outdated skin for it. Other changes wait
+   * for the next render.
    */
   public void refresh() {
     for (TabView view : getViews()) view.refreshEntry(this);
